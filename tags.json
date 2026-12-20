@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "culturez",
+  "kind": "instrument",
+  "style": "polysynth",
+  "family": "Synth",
+  "tags": [
+    "physical-modeling",
+    "polyphonic",
+    "pads",
+    "bells",
+    "ambient",
+    "texture",
+    "experimental",
+    "fm"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
